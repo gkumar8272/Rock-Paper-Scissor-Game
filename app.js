@@ -56,10 +56,10 @@ const playGame = (userChoice) => {
 
 choices.forEach((choice) => {
   choice.addEventListener("click", () => {
-    // 🔴 FIX 2: id is lowercase
     const userChoice = choice.getAttribute("id");
     playGame(userChoice);
   });
 });
 
 });
+
